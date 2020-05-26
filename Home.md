@@ -6,4 +6,6 @@ Welcome to the TheBookOfOhdsi_JPN wiki!
 - [[iPadだけでの翻訳の進め方]]
 - [[レビューのやりかた]]
 - [[分担]]
+- [[用語辞書]]
+
 
