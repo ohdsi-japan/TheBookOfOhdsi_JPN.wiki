@@ -23,8 +23,11 @@ https://github.com/ohdsi-japan/TheBookOfOhdsi_JPN
 
 ![Repository URL](Repository.png)
 
-## 翻訳用Extensionの導入
+## (オプション)翻訳用Extensionの導入
 
+(VScode Google Translate)[https://github.com/funkyremi/vscode-google-translate] などの翻訳向けExtension を導入すると翻訳がはかどります。とくに、インラインコード ("\`...\`") が入っているパラグラフなどを翻訳するときは、パラグラフをまとめて機械翻訳にかけるとおかしくなりがちで、選択部分だけを翻訳する、というような機能(このExtensionを入れていると Alt+Shift+T) があると便利です。
+
+## 翻訳済みファイルのコミット、プッシュ
 
 
 
