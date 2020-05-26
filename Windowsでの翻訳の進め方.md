@@ -12,11 +12,16 @@ https://gitforwindows.org/ から、Windows用のGitをダウンロードして�
 ## リポジトリのチェックアウト
 
 Visual Studio Codeを起動して、Ctrl+Shift+Pを押してコマンドパレット(">"記号) を出し、Git: Cloneのメニューを選びます。Git ぐらいまでタイプすると候補が表示されるはずです。
+
+![Git Extension](Git.png)
+
 リポジトリのURLを入力するよう促されるので、
 ```
 https://github.com/ohdsi-japan/TheBookOfOhdsi_JPN
 ```
 と入力しましょう。リポジトリを自分のPCにクローンするので、クローン先のフォルダを選択すると、ダウンロードが始まります。ダウンロードが終了すると、選択したフォルダにリポジトリのコピーが作られているはずです。
+
+![Repository URL](Repository.png)
 
 ## 翻訳用Extensionの導入
 
