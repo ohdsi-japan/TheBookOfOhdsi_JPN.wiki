@@ -29,5 +29,8 @@ https://github.com/ohdsi-japan/TheBookOfOhdsi_JPN
 
 ## 翻訳済みファイルのコミット、プッシュ
 
+基本的には、masterブランチではなく、JapaneseTranslationブランチにPushしてください。
+(本家リポジトリに不要なPull Requestが飛ぶのを防ぐため、デフォルトブランチをJapaneseTranslationブランチとしているためです)
+
 
 
